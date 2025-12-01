@@ -1,0 +1,16 @@
+/* style.css - minimal and clean */
+body { font-family: Arial, Helvetica, sans-serif; margin:20px; background:#f5f7fb; color:#222; }
+.topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+.topbar a { text-decoration:none; padding:6px 10px; background:#eaeef6; border-radius:6px; color:#333; }
+.card { background:white; border-radius:8px; padding:18px; box-shadow:0 2px 6px rgba(20,30,60,0.06); margin-bottom:12px; }
+h2,h3,h4 { margin:0 0 10px 0; color:#1f2d4d; }
+form input[type=text], form input[type=email], form input[type=password], form input[type=date], form input[type=number], select, textarea {
+    width:100%; padding:8px; border:1px solid #dfe6f0; border-radius:6px; box-sizing:border-box;
+}
+button, input[type=submit] { padding:8px 14px; border:none; background:#2b6cb0; color:white; border-radius:6px; cursor:pointer; }
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+table th, table td { border:1px solid #e6eef7; padding:8px; text-align:left; }
+.small { width:160px; display:inline-block; padding:12px; margin-right:8px; }
+.menu a { display:inline-block; margin-right:10px; padding:6px 10px; background:#fff; border-radius:6px; text-decoration:none; border:1px solid #e6eef7; color:#1f2d4d; }
+.error { color:#b00020; }
+.success { color: #007b00; }
